@@ -1,156 +1,41 @@
-# FIFA World Cup Analytics Dashboard
+<div align="center">
 
-An interactive and visually engaging Power BI dashboard project focused on analyzing FIFA World Cup history and global football rankings.
-This project combines historical tournament insights with modern FIFA ranking analytics using dynamic visual storytelling and data-driven exploration.
+# FIFA World Cup Analytics
 
----
+### 22 tournaments, 964 matches, 2,720 goals.
 
-# Dashboard Overview
+World Cup history from 1930 to 2022 in an interactive Power BI dashboard.
 
-The project contains **two interactive dashboard pages**:
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-512BD4?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
 
-## 1. FIFA World Cup Analytics Dashboard
-
-Focused on historical FIFA World Cup insights from 1930–2022.
-
-### Key Insights:
-
-* Total World Cup matches and goals
-* Tournament attendance trends
-* Most successful football nations
-* Tournament expansion over time
-* Host nation analysis
-* Historical World Cup storytelling
+</div>
 
 ---
 
-## 2. FIFA Global Rankings Dashboard
+<img src="https://github.com/user-attachments/assets/da5cc488-b111-4fdc-8ad6-292c7674f0fb" alt="FIFA World Cup history dashboard" width="100%">
 
-Focused on modern FIFA rankings and football dominance analysis.
+## What the data says
 
-### Key Insights:
+- **Brazil** has won the most titles, with 5.
+- The tournament grew from **13 teams in 1930** to 32 in recent editions.
+- About **44 million** people have watched from the stands.
 
-* Top nations by FIFA points
-* Global football influence
-* Confederation distribution
-* Rank vs points analysis
-* Top 5 football nation share
-* Comparative football analytics
+## Two dashboards
 
----
+**World Cup history** covers matches, goals, attendance, hosts and champions.
 
-# Features
+**Global rankings** covers 211 national teams from the October 2022 FIFA ranking, by points and confederation.
 
-* Interactive slicers and filters
-* KPI cards for key metrics
-* Scatter plot analysis
-* Treemap visualizations
-* Filled map analytics
-* Donut chart comparisons
-* Multi-page dashboard design
-* Dark-themed modern UI
-* Sports-focused visual storytelling
+<img src="https://github.com/user-attachments/assets/7cea59a8-f05b-4de8-a61e-6c94ee80ec48" alt="FIFA global rankings dashboard" width="100%">
 
----
+## Open it
 
-# Tools & Technologies Used
+Download `PowerBI File/FIFA_WorldCup_Analytics.pbix` and open it in [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop). The raw and cleaned data are both included.
 
-| Tool               | Purpose                       |
-| ------------------ | ----------------------------- |
-| Power BI           | Dashboard development         |
-| Excel              | Data cleaning & preprocessing |
-| Data Visualization | Insight generation            |
-| DAX                | KPI calculations & measures   |
+## Author
 
----
+**Ranjith A R** · [GitHub](https://github.com/ranjith-nayak) · [LinkedIn](https://www.linkedin.com/in/ranjith-a-r) · [Portfolio](https://ranjith-a-r.vercel.app)
 
-# Dataset Information
-
-The dashboard uses FIFA-related datasets including:
-
-* FIFA World Cup historical records
-* Global FIFA rankings data
-* Team performance statistics
-* Confederation-based football data
-
----
-
-# Dashboard Preview
-
-## FIFA World Cup Analytics Dashboard
-
-<img width="1309" height="735" alt="Screenshot 2026-05-26 145445" src="https://github.com/user-attachments/assets/da5cc488-b111-4fdc-8ad6-292c7674f0fb" />
-
-
----
-
-## FIFA Global Rankings Dashboard
-
-<img width="1311" height="736" alt="Screenshot 2026-05-26 145507" src="https://github.com/user-attachments/assets/7cea59a8-f05b-4de8-a61e-6c94ee80ec48" />
-
-
----
-
-# Key Visualizations
-
-* KPI Cards
-* Clustered Bar Charts
-* Scatter Charts
-* Treemaps
-* Filled Maps
-* Donut Charts
-* Interactive Slicers
-
----
-
-# Project Highlights
-
-* Built a complete multi-page Power BI dashboard project
-* Applied modern dashboard design principles
-* Created visually consistent sports analytics dashboards
-* Used interactive storytelling for better data interpretation
-* Focused on clean layout, readability, and professional presentation
-
----
-
-# Learning Outcomes
-
-Through this project, I improved my skills in:
-
-* Power BI dashboard design
-* Data visualization
-* Data cleaning
-* DAX calculations
-* UI consistency and layout design
-* Sports analytics storytelling
-
----
-
-# Future Improvements
-
-* Add advanced drill-through pages
-* Add custom tooltips
-* Include live football datasets
-* Create player-level analytics
-* Add predictive analytics models
-
----
-
-# Author
-
-**Ranjith A R**
-
-📧 [24ranjith2003@gmail.com](mailto:24ranjith2003@gmail.com)  
-🌐 [Portfolio](https://ranjith-nayak.github.io)  
-💼 [LinkedIn](https://www.linkedin.com/in/ranjith-nayak)  
-💻 [GitHub](https://github.com/ranjith-nayak)
-
----
-
-## 📄 License
-This project is licensed under the APACHE 2.0 License.
-
----
-
-⭐ *If you found this project interesting, consider giving it a star on GitHub!*
-
+Licensed under [Apache 2.0](LICENSE).
